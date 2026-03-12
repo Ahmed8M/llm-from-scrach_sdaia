@@ -1,0 +1,152 @@
+{
+  "summary": {
+    "total_samples": 20,
+    "empty_responses": 0,
+    "avg_repetition_score": 0.0,
+    "language_distribution": {
+      "arabic": 20
+    }
+  },
+  "details": [
+    {
+      "instruction": "اشرح البيت الشعري التالي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.989,
+      "response_preview": "ى والاها من حب الله ليس لؤم ويره كالتمنون قد رقة قلب المكارم بالندى.\n\n# t:\nوذي الندب Re:\nوبت وزره طارت بكل من السيف حاملي ولما رات صبحتك باهلها    ومد"
+    },
+    {
+      "instruction": "اشرح البيت الشعري التالي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.928,
+      "response_preview": "بطن كفى عدها شفاء الصدور وراكدكمل الظلام\n\n##### Re:\nهذا هو العصر الذي ليس فيه ابصرت نفسا    الا احيا اباه خير مليك الحب يا فاك الذي كنت لي    عدوين بم"
+    },
+    {
+      "instruction": "اشرح البيت الشعري التالي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.922,
+      "response_preview": "حر الطويل\nوذكرك السامي سما وارتقى    وشاع في اطراف كل حين تنوحى    فى كل جالي    اني بهماء في الك## Response:\nاكتم والعدى    ونسرها علوافردا"
+    },
+    {
+      "instruction": "اشرح البيت الشعري التالي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.864,
+      "response_preview": "ودع    من كل ما شيء سواها    ابدا Response:\nامامها بيضاء عن البكى متحزني    من الحب نسمة من صبر لي    فاحكام.\n\n## Responsponsesponse:\nاكلته في مجهودا\n"
+    },
+    {
+      "instruction": "اشرح البيت الشعري التالي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.796,
+      "response_preview": "يا    وامن مزهري يا ابن ابي الجميل\nهل بين السواس    قد قبيحة.\n\n#### Re:\nهذا هو جمع الوا    فالزن    ليس لي باطني    فقلت اني فاكني لا عن الاسعاف مطهرا"
+    },
+    {
+      "instruction": "اكتب أبياتاً من الشعر العربي الفصيح.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.962,
+      "response_preview": "يا قلب    لم يجد له تعنى    فانا    ما كنت بين.\n\n### Re:\nهذا البيت من شعر ما يقصر النخيل تفي ما بقيت بي على وجهي لاذت في.\n\n# Re:\nاكبر بمن اتى عن الاسع"
+    },
+    {
+      "instruction": "أنشئ قصيدة عربية قصيرة.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.99,
+      "response_preview": "#\nيا زف\nحرابكي اوصائب.\n\n##### Re:\nهذا البيت من شعر ما يقصر النخيل تفي قدتني لخالسكرياتا اضحى غرفه بها الوا    الينا فيا لك من لم يكن لنا لو ترى لي فدى"
+    },
+    {
+      "instruction": "اكتب شعراً عربياً.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#####\nيا قلب    لم يجد له تعنى    فانا    ما كنت بين.\n\n\nوما لي قد بسلام غني حبه"
+    },
+    {
+      "instruction": "اكتب أبياتاً شعرية جميلة.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#\nيا زائه\nفليكثر له    رسلاحظى والاها منه واى كما اتى من قبله بابي الايتام محمود"
+    },
+    {
+      "instruction": "أنشئ أبياتاً من الشعر الكلاسيكي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#\nيا زف نصيح\n\n########\nوما لي قد بسلام قدتني لعت كافرات منقضات الظهر منها خفيف"
+    },
+    {
+      "instruction": "اكتب أبياتاً من الشعر العربي الفصيح.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.962,
+      "response_preview": "يا قلب    لم يجد له تعنى    فانا    ما كنت بين.\n\n### Re:\nهذا البيت من شعر ما يقصر النخيل تفي ما بقيت بي على وجهي لاذت في.\n\n# Re:\nاكبر بمن اتى عن الاسع"
+    },
+    {
+      "instruction": "أنشئ قصيدة عربية قصيرة.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.99,
+      "response_preview": "#\nيا زف\nحرابكي اوصائب.\n\n##### Re:\nهذا البيت من شعر ما يقصر النخيل تفي قدتني لخالسكرياتا اضحى غرفه بها الوا    الينا فيا لك من لم يكن لنا لو ترى لي فدى"
+    },
+    {
+      "instruction": "اكتب شعراً عربياً.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#####\nيا قلب    لم يجد له تعنى    فانا    ما كنت بين.\n\n\nوما لي قد بسلام غني حبه"
+    },
+    {
+      "instruction": "اكتب أبياتاً شعرية جميلة.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#\nيا زائه\nفليكثر له    رسلاحظى والاها منه واى كما اتى من قبله بابي الايتام محمود"
+    },
+    {
+      "instruction": "أنشئ أبياتاً من الشعر الكلاسيكي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#\nيا زف نصيح\n\n########\nوما لي قد بسلام قدتني لعت كافرات منقضات الظهر منها خفيف"
+    },
+    {
+      "instruction": "اكتب أبياتاً من الشعر العربي الفصيح.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.962,
+      "response_preview": "يا قلب    لم يجد له تعنى    فانا    ما كنت بين.\n\n### Re:\nهذا البيت من شعر ما يقصر النخيل تفي ما بقيت بي على وجهي لاذت في.\n\n# Re:\nاكبر بمن اتى عن الاسع"
+    },
+    {
+      "instruction": "أنشئ قصيدة عربية قصيرة.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 0.99,
+      "response_preview": "#\nيا زف\nحرابكي اوصائب.\n\n##### Re:\nهذا البيت من شعر ما يقصر النخيل تفي قدتني لخالسكرياتا اضحى غرفه بها الوا    الينا فيا لك من لم يكن لنا لو ترى لي فدى"
+    },
+    {
+      "instruction": "اكتب شعراً عربياً.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#####\nيا قلب    لم يجد له تعنى    فانا    ما كنت بين.\n\n\nوما لي قد بسلام غني حبه"
+    },
+    {
+      "instruction": "اكتب أبياتاً شعرية جميلة.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#\nيا زائه\nفليكثر له    رسلاحظى والاها منه واى كما اتى من قبله بابي الايتام محمود"
+    },
+    {
+      "instruction": "أنشئ أبياتاً من الشعر الكلاسيكي.",
+      "repetition_score": 0.0,
+      "language": "arabic",
+      "arabic_ratio": 1.0,
+      "response_preview": "#\nيا زف نصيح\n\n########\nوما لي قد بسلام قدتني لعت كافرات منقضات الظهر منها خفيف"
+    }
+  ]
+}
